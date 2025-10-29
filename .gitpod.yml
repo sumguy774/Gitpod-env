@@ -1,0 +1,17 @@
+image:
+  file: .gitpod.Dockerfile
+
+tasks:
+  - name: Setup Environment
+    init: |
+      sudo apt update
+      sudo apt install -y clang make gcc gdb libcs50 python3 python3-pip
+      pip install cs50 check50 style50 submit50
+    command: |
+      clear
+      echo "✅ CS50-like environment ready!"
+vscode:
+  extensions:
+    - cs50.vscode-cs50
+    - ms-vscode.cpptools
+    - ms-python.python
